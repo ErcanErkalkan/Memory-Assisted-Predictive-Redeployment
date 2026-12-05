@@ -84,4 +84,4 @@ python run_pipeline.py --stage all
 
 - **Benchmark validation:** All 14 CEC 2018 DF1–DF14 report equations agree with Apache-2.0 `FlexDMO` (commit `e4b51220`) to $\le 5.68 \times 10^{-14}$.
 - **Algorithm provenance & boundaries:** `PlatEMO`'s `PPS.m` implements constrained *Push-and-Pull Search* (Fan et al., 2019) and is disambiguated from Zhou, Jin & Zhang (2014) PPS. Author-distributed canonical repositories for RVCP, T-DMOEA, AB-DMOEA, and ARMS remain unavailable or unlicensed and are excluded from primary inference.
-- **Transparency & AI disclosure:** Generative AI coding tools assisted with code refactoring, experimental execution, mathematical/statistical verification, and documentation; full scope is documented in the revision archive and remains subject to independent author verification and journal editorial review.
+
