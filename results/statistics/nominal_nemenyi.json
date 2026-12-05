@@ -1,0 +1,182 @@
+[
+  {
+    "metric":"HV",
+    "arm_a":"direct",
+    "arm_b":"filtered",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.9979969134
+  },
+  {
+    "metric":"HV",
+    "arm_a":"direct",
+    "arm_b":"local_rank_control",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0498642376
+  },
+  {
+    "metric":"HV",
+    "arm_a":"direct",
+    "arm_b":"memory_random",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.1676369515
+  },
+  {
+    "metric":"HV",
+    "arm_a":"direct",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.928810489
+  },
+  {
+    "metric":"HV",
+    "arm_a":"filtered",
+    "arm_b":"local_rank_control",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.1102703218
+  },
+  {
+    "metric":"HV",
+    "arm_a":"filtered",
+    "arm_b":"memory_random",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0814189831
+  },
+  {
+    "metric":"HV",
+    "arm_a":"filtered",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.7980224698
+  },
+  {
+    "metric":"HV",
+    "arm_a":"local_rank_control",
+    "arm_b":"memory_random",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0000069358
+  },
+  {
+    "metric":"HV",
+    "arm_a":"local_rank_control",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0037377176
+  },
+  {
+    "metric":"HV",
+    "arm_a":"memory_random",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.610531354
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"direct",
+    "arm_b":"filtered",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.9997328735
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"direct",
+    "arm_b":"local_rank_control",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.1102703218
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"direct",
+    "arm_b":"memory_random",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0694663226
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"direct",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.7638616947
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"filtered",
+    "arm_b":"local_rank_control",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0694663226
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"filtered",
+    "arm_b":"memory_random",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.1102703218
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"filtered",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.8589513874
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"local_rank_control",
+    "arm_b":"memory_random",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0000050353
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"local_rank_control",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.0029716939
+  },
+  {
+    "metric":"IGD",
+    "arm_a":"memory_random",
+    "arm_b":"pymoo_nsga2_scheduled",
+    "groups":5,
+    "families":13,
+    "method":"exploratory Nemenyi on base-family ranks",
+    "p":0.610531354
+  }
+]

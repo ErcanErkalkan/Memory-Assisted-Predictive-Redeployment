@@ -1,0 +1,28 @@
+[
+  {
+    "name": "FlexDMO_PPS_NSGA2",
+    "repo": "https://github.com/Xieliuliuliu/FlexDMO",
+    "commit": "e4b51220164ddde2da71d7ce20a79b61230dc807",
+    "license": "Apache-2.0",
+    "pps_source_sha256": "b24507a2f6475a776be9ace56af251b3071f12bfec1102e4f18b99a6f32d72ba",
+    "problem": "DF1 (d=10, N=40, n=10, tau=5, initial_convergence=50*N=2000, total_change_time=6)",
+    "elapsed_seconds": 0.44582540006376803,
+    "total_counted_FE": 3200,
+    "final_t_step": 5,
+    "centers_recorded": 5,
+    "ar_prediction_triggered": true
+  },
+  {
+    "name": "FlexDMO_PPS_RMMEDA",
+    "repo": "https://github.com/Xieliuliuliu/FlexDMO",
+    "commit": "e4b51220164ddde2da71d7ce20a79b61230dc807",
+    "license": "Apache-2.0",
+    "pps_source_sha256": "b24507a2f6475a776be9ace56af251b3071f12bfec1102e4f18b99a6f32d72ba",
+    "problem": "DF1 (d=10, N=40, n=10, tau=5, initial_convergence=50*N=2000, total_change_time=6)",
+    "elapsed_seconds": 1.1045560999773443,
+    "total_counted_FE": 3200,
+    "final_t_step": 5,
+    "centers_recorded": 5,
+    "ar_prediction_triggered": true
+  }
+]

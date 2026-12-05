@@ -1,0 +1,74 @@
+{
+  "independent_verification_passed": true,
+  "tables_verified": [
+    {
+      "table": "nominal_tests",
+      "rows_verified": 160,
+      "max_mean_abs_err": 3.3306690738754696e-16,
+      "max_rank_biserial_abs_err": 1.1102230246251565e-16,
+      "max_holm_abs_err": 2.3314683517128287e-15,
+      "max_cliffs_delta_abs_err": 2.220446049250313e-16,
+      "status": "PASSED"
+    },
+    {
+      "table": "ablation_tests",
+      "rows_verified": 72,
+      "max_mean_abs_err": 9.93129189996722e-17,
+      "max_rank_biserial_abs_err": 1.1102230246251565e-16,
+      "max_holm_abs_err": 3.497202527569243e-15,
+      "max_cliffs_delta_abs_err": 0.0,
+      "status": "PASSED"
+    },
+    {
+      "table": "three_objective_tests",
+      "rows_verified": 12,
+      "max_mean_abs_err": 8.847089727481716e-17,
+      "max_rank_biserial_abs_err": 8.326672684688674e-17,
+      "max_holm_abs_err": 9.003214840319629e-16,
+      "max_cliffs_delta_abs_err": 0.0,
+      "status": "PASSED"
+    },
+    {
+      "table": "noise_endpoint_tests",
+      "rows_verified": 48,
+      "max_mean_abs_err": 9.139824314052802e-17,
+      "max_rank_biserial_abs_err": 8.326672684688674e-17,
+      "max_holm_abs_err": 0.0,
+      "status": "PASSED"
+    },
+    {
+      "table": "dnsga2_matched_tests",
+      "rows_verified": 40,
+      "max_mean_abs_err": 1.6653345369377348e-16,
+      "max_rank_biserial_abs_err": 1.1102230246251565e-16,
+      "max_holm_abs_err": 1.0018028073766061e-16,
+      "max_cliffs_delta_abs_err": 0.0,
+      "status": "PASSED"
+    },
+    {
+      "table": "pps_matched_tests",
+      "rows_verified": 80,
+      "max_mean_abs_err": 1.3183898417423734e-16,
+      "max_rank_biserial_abs_err": 1.1102230246251565e-16,
+      "max_holm_abs_err": 1.9012569296705806e-15,
+      "max_cliffs_delta_abs_err": 0.0,
+      "status": "PASSED"
+    },
+    {
+      "table": "scale_app_tests",
+      "rows_verified": 12,
+      "max_mean_abs_err": 9.90960785651751e-17,
+      "max_rank_biserial_abs_err": 2.7755575615628914e-17,
+      "max_holm_abs_err": 4.996003610813204e-16,
+      "max_cliffs_delta_abs_err": 0.0,
+      "status": "PASSED"
+    },
+    {
+      "table": "nominal_family_ranks_friedman",
+      "rows_verified": 10,
+      "status": "PASSED"
+    }
+  ],
+  "permutation_tests_computed": 376,
+  "subgroups_summarized": 42
+}

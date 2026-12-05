@@ -1,0 +1,11 @@
+{
+  "trajectories": 600,
+  "optimizer_FE": 1680000,
+  "offline_endpoint_FE": 240000,
+  "detector_FE": 121320,
+  "refresh_FE": 202800,
+  "largest_offspring_batch": 60,
+  "states_with_stale_cached_rows": 0,
+  "adjusted_significant": 40,
+  "filtered_favorable": 7
+}

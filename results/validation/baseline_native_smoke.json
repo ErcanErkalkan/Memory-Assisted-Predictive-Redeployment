@@ -1,0 +1,378 @@
+[
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 1,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 2,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 3,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 4,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 5,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 6,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 7,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 8,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 9,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 10,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 11,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 12,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 13,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 14,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "NSGA2",
+    "package": "0.6.1.6",
+    "sha256": "6dc5dcdbf3dcedf14e0eda822bc0b483b17ba5ff7305e75661b90390e8d4bef0",
+    "iteration": 15,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 1,
+    "state": 0,
+    "FE": 40,
+    "batch_sizes": [
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 2,
+    "state": 0,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 3,
+    "state": 0,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 4,
+    "state": 0,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 5,
+    "state": 0,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 6,
+    "state": 1,
+    "FE": 84,
+    "batch_sizes": [
+      4,
+      40,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 7,
+    "state": 1,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 8,
+    "state": 1,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 9,
+    "state": 1,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 10,
+    "state": 1,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 11,
+    "state": 2,
+    "FE": 84,
+    "batch_sizes": [
+      4,
+      40,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 12,
+    "state": 2,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 13,
+    "state": 2,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 14,
+    "state": 2,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  },
+  {
+    "algorithm": "DNSGA2",
+    "package": "0.6.1.6",
+    "sha256": "281bf4509582f54467556d57b7c20f0c41f5f649b6d1dfc5ea0c4db0fb935748",
+    "iteration": 15,
+    "state": 2,
+    "FE": 44,
+    "batch_sizes": [
+      4,
+      40
+    ],
+    "population_stale": 0
+  }
+]

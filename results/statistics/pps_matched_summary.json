@@ -1,0 +1,22 @@
+{
+  "total_trajectories": 1200,
+  "total_optimizer_FE": 3360000,
+  "arms": {
+    "flexdmo_pps_local_ops": {
+      "trajectories": 600,
+      "optimizer_FE": 1680000,
+      "ar_active_states": 3600,
+      "adjusted_significant": 23,
+      "filtered_favorable": 21,
+      "comparator_favorable": 2
+    },
+    "flexdmo_pps_pymoo_ops": {
+      "trajectories": 600,
+      "optimizer_FE": 1680000,
+      "ar_active_states": 3600,
+      "adjusted_significant": 39,
+      "filtered_favorable": 6,
+      "comparator_favorable": 33
+    }
+  }
+}

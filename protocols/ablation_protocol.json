@@ -1,0 +1,23 @@
+{
+  "id": "JMSM1989464-FINAL-ABLATION-01",
+  "scenarios": ["FDA2", "DF2", "APP-RESOURCE", "APP-SCHEDULING"],
+  "seed_start": 56100,
+  "seeds_per_case": 30,
+  "states": 10,
+  "population": 40,
+  "dimension": 10,
+  "FE_per_state": 280,
+  "arms": {
+    "filtered": "Complete response and fixed 28/14/10/20/8 quotas.",
+    "direct": "Mandatory acceptance of first ten prediction rows.",
+    "memory_random": "No memory-source proposals. 24 recent and transfer rows replaced with role-matched uniform variates, with archive maintenance and history retained.",
+    "no_memory": "As memory_random with archive maintenance disabled; saved archive reevaluations are spent on offspring. History is retained.",
+    "no_history": "History is held empty. The transfer and prediction generators use their normal empty-history fallbacks. Recent archive remains.",
+    "no_elite": "Replace elite slots with distinct uniform draws. Parent reevaluation remains charged.",
+    "no_diversity": "Remove uniform diversity proposals and allocate those eight slots to elite; crowding remains active.",
+    "no_prediction_fixed_quota": "Replace prediction rows with role-matched random draws; other quotas unchanged.",
+    "no_prediction_renormalized": "Remove the prediction source and renormalize the remaining quotas by largest remainder to 37/19/13/0/11.",
+    "immigrants": "80 independently sampled uniform proposals with normal selection and archive budget."
+  },
+  "comparison": "System-level paired seed means. 72 comparisons (4 cases x 9 interventions x 2 metrics) jointly Holm adjusted. Only first-change common-pool admission is isolated; subsequent trajectories can differ. Fixed and renormalized no-prediction interventions are both evaluated."
+}

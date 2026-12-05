@@ -1,0 +1,19 @@
+{
+  "seeds": 180,
+  "new_seeds": 156,
+  "pairs": 6480,
+  "new_pairs": 5616,
+  "new_physical_FE": 1853280,
+  "reused_pilot_FE": 285120,
+  "logical_FE": 3110400,
+  "offline_oracle_checks": 2656800,
+  "offline_archive_FE_new": 45711,
+  "max_metric_error": 7.771561172376097e-16,
+  "original_hash_mismatches": 174,
+  "count_lower": 4051,
+  "count_equal": 2372,
+  "count_higher": 57,
+  "zero_prediction_arm_event": 568,
+  "minimum_holm": 1.0,
+  "adjusted_significant": 0
+}

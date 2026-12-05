@@ -1,0 +1,11 @@
+{
+  "new_trajectories": 2280,
+  "unique_nominal_trajectories": 3000,
+  "new_FE": 6384000,
+  "unique_nominal_FE": 8400000,
+  "significant": {
+    "archived_local_reanalysis": 19,
+    "library": 37,
+    "new_local": 43
+  }
+}

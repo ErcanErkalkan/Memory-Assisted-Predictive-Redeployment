@@ -1,0 +1,16 @@
+{
+  "id": "JMSM1989464-FINAL-3OBJ-01",
+  "scope": "Fresh local comparison using report-equation DF10 and DF11 under a scheduled budget. Independent of historical R17.",
+  "scenarios": ["DF10", "DF11"],
+  "arms": ["filtered", "direct", "memory_random", "local_rank_control"],
+  "seed_start": 56200,
+  "seeds_per_case": 30,
+  "states": 10,
+  "N": 40,
+  "d": 10,
+  "FE_per_state": 280,
+  "time": "state / 5",
+  "box": {"DF10": 1.2, "DF11": 2.4},
+  "IGD": "31-by-31 feasible angular parameter grid in unnormalized objective units",
+  "analysis": "Twelve paired signed-rank tests and joint Holm correction, using the mean of ten state endpoints per seed."
+}

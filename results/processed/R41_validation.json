@@ -1,0 +1,16 @@
+{
+  "archives": 10,
+  "internal_hashes": 680,
+  "archive_members": 821,
+  "unique_trajectories": 1284,
+  "unique_endpoints": 12840,
+  "unique_FE": 5964000,
+  "unique_endpoint_vector_pairs": 823200,
+  "run_metric_means_checked_including_R36": 4212,
+  "unique_run_metric_means_checked": 3708,
+  "max_mean_difference": 1.7763568394002505e-15,
+  "first_change_pool_pairs_unique": 240,
+  "unique_admission_count_checks": 11400,
+  "checkpoint_files": 564,
+  "flagged_text_members": 1
+}

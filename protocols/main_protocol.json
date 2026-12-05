@@ -1,0 +1,20 @@
+{
+  "id": "JMSM1989464-FINAL-GRID-01",
+  "scope": "New independent trajectories on 14 adapted scenarios missing from the R32/R34 grid. The six existing scenarios are reused with their original references and seeds.",
+  "historical_recovery": false,
+  "scenarios": ["FDA3", "dMOP1", "dMOP2", "dMOP3", "DF3", "DF4", "DF5", "FDA1-HF", "FDA1-HS", "dMOP2-LF", "dMOP2-HS", "DF1-HF", "DF4-HS", "DF5-HF"],
+  "seed_start": 56000,
+  "seed_end_exclusive": 56030,
+  "states": 10,
+  "population": 40,
+  "dimension": 10,
+  "per_state_FE": 280,
+  "memory": 40,
+  "history": 4,
+  "local_arms": ["filtered", "direct", "memory_random", "local_rank_control"],
+  "library_arm": "pymoo NSGA-II operators, 0.6.1.6, explicit scheduled parent reevaluation and strict per-state FE budget",
+  "proposal_counts": [28, 14, 10, 20, 8],
+  "reference": "1001 analytically constructed feasible witnesses before nondominance filtering. DF4 interval truncated to physical range. Scenario-derived HV box computed offline using all state reference witnesses.",
+  "inference": "For new cases, pooled family of 14 cases x 3 local contrasts x 2 metrics; pair by seed, use within-trajectory state-mean HV/IGD, Wilcoxon and Holm. Library arm has a separate family.",
+  "adapted_HF_LF_interpretation": "V0 HF/LF multiply objective phase, with the same scheduled change boundaries. This is not a separate frequency-of-notification experiment."
+}

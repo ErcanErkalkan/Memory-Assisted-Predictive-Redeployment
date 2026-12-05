@@ -1,0 +1,7 @@
+{
+  "trajectories": 240,
+  "optimizer_FE": 1680000,
+  "adjusted_significant": 5,
+  "filtered_favorable": 5,
+  "comparator_favorable": 0
+}

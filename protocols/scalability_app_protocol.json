@@ -1,0 +1,18 @@
+{
+  "id": "JMSM1989464-FINAL-SCALE-APP-01",
+  "scope": "Fresh large-scale evaluation (N=100, d=30, B=7N=700 FE/state) on APP-RESOURCE and APP-SCHEDULING, extending R37/R38 large-scale FDA1/DF2 evidence to the application-inspired continuous synthetic models.",
+  "scenarios": ["APP-RESOURCE", "APP-SCHEDULING"],
+  "arms": ["filtered", "direct", "memory_random", "local_rank_control"],
+  "seed_start": 56400,
+  "seeds_per_case": 30,
+  "states": 10,
+  "N": 100,
+  "d": 30,
+  "FE_per_state": 700,
+  "K": 100,
+  "H": 4,
+  "quotas": [70, 35, 25, 50, 20],
+  "direct_reserved_q": 25,
+  "reference": "R22 analytical APP supported curves reconstructed for d=30 (matching the APP-RESOURCE and APP-SCHEDULING continuous formulations at d=30) with R32 APP reference boxes. Offline only.",
+  "inference": "Paired two-sided Wilcoxon signed-rank tests on 30 seed means per scenario/comparator/metric (2 scenarios x 3 comparators x 2 metrics = 12 tests), jointly Holm adjusted."
+}

@@ -1,4 +1,32 @@
-# LaTeX build byproducts
+# Local manuscript / Google Drive folders (kept outside code-only GitHub repository)
+JMSM_PRR_NSGAII/
+
+# Generated data, figures, tables, and binary archives (code-only GitHub policy)
+*.zip
+*.rar
+*.tar
+*.gz
+*.npz
+*.partial
+*.csv
+*.pdf
+*.png
+*.tex
+*.bib
+*.bbl
+staging/
+
+# Python / testing artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# LaTeX build artifacts
 *.aux
 *.log
 *.fdb_latexmk
@@ -13,17 +41,7 @@
 *.bcf
 *.run.xml
 
-# Python/runtime byproducts
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.venv/
-venv/
-*.egg-info/
-
-# Local editor/OS files
+# OS / editor noise
 .DS_Store
 Thumbs.db
 desktop.ini

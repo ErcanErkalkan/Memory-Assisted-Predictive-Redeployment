@@ -1,0 +1,15 @@
+{
+  "id": "JMSM1989464-FINAL-DNSGA2-MFE-01",
+  "scope": "Matched-FE comparison using pymoo 0.6.1.6 D-NSGA-II version A. Budget adaptation of the unmodified upstream response, rather than author-distributed code.",
+  "states": 10,
+  "N": 40,
+  "d": 10,
+  "FE_per_state": 280,
+  "detection_rate": 0.1,
+  "replacement_probability": 0.3,
+  "epsilon": 0,
+  "schedule": "The active objective advances only when a state consumes 280 FE. Algorithm receives only the current callable and compares sampled values to cached values.",
+  "budget_adaptation": "Upstream detection and replacement are retained. A final iteration can request a variable offspring batch to exhaust exactly the remaining FE after the detection and refresh costs. Offspring generation beyond the standard batch size can occur in this terminal iteration.",
+  "offline_validation": "At each endpoint objectives of all 40 surviving decisions are independently computed at the current state for HV/IGD and stale-cache auditing. These values are not returned to the algorithm.",
+  "pairing": "Common initial populations and all 20 adapted scenarios from the nominal grid; 30 independent seeds per case. Separate family of 40 paired endpoint comparisons with Holm adjustment."
+}

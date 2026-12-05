@@ -1,0 +1,19 @@
+{
+  "id": "JMSM1989464-FINAL-PPS-MFE-01",
+  "scope": "Matched-FE comparison using the Apache-2.0 third-party Population Prediction Strategy (FlexDMO, commit e4b51220164ddde2da71d7ce20a79b61230dc807, implementing Zhou, Jin & Zhang 2014 AR(3) center/manifold prediction and midpoint boundary repair). Transparently labeled as a source-informed third-party adaptation, distinct from both Zhou et al.'s original RM-MEDA binary and the historical V0 centroid surrogate.",
+  "upstream_repo": "https://github.com/Xieliuliuliu/FlexDMO",
+  "upstream_commit": "e4b51220164ddde2da71d7ce20a79b61230dc807",
+  "upstream_license": "Apache-2.0",
+  "ar_order": 3,
+  "history_length": 23,
+  "arms": {
+    "flexdmo_pps_local_ops": "FlexDMO PPS response (hybrid init for changes 1-3, AR(3) center + manifold prediction with midpoint repair for changes 4-9) paired with the local arithmetic-blend/Gaussian operators and rank/crowding survival under exact 280 FE/state. Isolates PPS response from search-operator differences.",
+    "flexdmo_pps_pymoo_ops": "Same FlexDMO PPS response paired with pinned pymoo 0.6.1.6 NSGA-II (SBX + polynomial mutation + survival) under exact 280 FE/state."
+  },
+  "states": 10,
+  "N": 40,
+  "d": 10,
+  "FE_per_state": 280,
+  "budget_accounting": "State 0: 40 initialization FE + 240 offspring FE = 280 FE. States 1-9: 40 PPS response evaluations (hybrid or AR(3)+manifold predicted population, no extra parent reevaluation) + 240 offspring FE = 280 FE. Offline metric verification is separate.",
+  "pairing": "Common initial populations and all 20 adapted scenarios from the nominal grid; 30 independent seeds per case. Each PPS arm forms a separate prespecified family of 40 paired endpoint comparisons (20 scenarios x 2 metrics) with Holm adjustment."
+}

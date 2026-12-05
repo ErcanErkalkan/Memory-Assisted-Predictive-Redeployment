@@ -1,0 +1,21 @@
+{
+  "id": "JMSM1989464-FINAL-NOISE-01",
+  "scope": "Conditional forks anchored in archived filtered trajectories under the documented adapted objectives. R42 pilot branches are retained separately and reused for the six-case aggregate.",
+  "scenarios": ["FDA1", "FDA2", "DF1", "DF2", "APP-RESOURCE", "APP-SCHEDULING"],
+  "states": 10,
+  "population": 40,
+  "dimension": 10,
+  "noise_levels": [0, 0.05, 0.15, 0.30],
+  "prediction_rows": [52, 72],
+  "direct_reserved_rows": [52, 62],
+  "recovery_offspring_checkpoints": [0, 40, 80, 120],
+  "recovery_target": "Both metrics must meet the current-state reevaluated parent quality at the same recorded checkpoint. First observed attainment is recorded, with right-censoring at 120 offspring FE.",
+  "recovery_auc": "Trapezoidal integration against offspring FE, divided by 120. Each metric retains its native units.",
+  "reference": "Archived R34 for FDA/DF and R32 for APP. Offline only.",
+  "analysis": "Two-sided paired Wilcoxon on 30 seed means per scenario/noise for endpoint HV and native IGD. One joint Holm family of 48. Seed-paired bootstrap 10000 draws, rank-biserial and exact sign sensitivity; rate uses total degraded admissions / total prediction admissions per seed with undefined rates omitted and counted. Other recovery/admission summaries are descriptive.",
+  "parents": {
+    "R32": "874b0fc8e00922d73d292257401072c098608789ee9864db356fa310d4f56d77",
+    "R34": "6b9d3f260d503ad5aac0c4f9762e0c5b0a910dbb4b1c0d841d7596ccaa49cf4a",
+    "V0": "674fceed44bb5a2ffafcffb0eee35868d5a9ad4244a6fd0b8832b5c9becd5d29"
+  }
+}
