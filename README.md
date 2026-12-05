@@ -3,11 +3,12 @@
 Unified post-revision source-code repository, frozen experimental protocols, benchmark validation suite, matched-FE dynamic comparators, statistical verification scripts, JSON summary records, and unit tests accompanying:
 
 > **Selection-filtered predictive redeployment for dynamic multi-objective evolutionary optimization: A mathematical modelling and simulation study**  
-> *(Journal of Mathematical Sciences and Modelling — JMSM, Revised Candidate)*
+> *(Journal of Mathematical Sciences and Modelling — JMSM, Revised Submission)*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20327987.svg)](https://doi.org/10.5281/zenodo.20327987)
 
-> **Version & branch policy:** This repository uses a single unified `main` branch (`v2.0.0`) containing source code, frozen JSON protocols, JSON verification records, documentation, and unit tests. Generated manuscript PDFs, LaTeX tables, figures, CSV ledgers, and raw binary trajectory archives (~325 MB of `.npz` blocks) are intentionally excluded from Git tracking and archived separately. The historical initial-submission snapshot linked to Zenodo DOI `10.5281/zenodo.20327988` remains permanently preserved at Git tag `v1.0.0`.
+> **Version & branch policy:** This repository uses a single unified `main` branch (`v2.0.0`) containing source code, frozen JSON protocols, JSON verification records, documentation, and unit tests. Generated manuscript PDFs, LaTeX tables, figures, CSV ledgers, and raw binary trajectory archives (~325 MB of `.npz` blocks) are intentionally excluded from Git tracking and archived separately. The persistent Zenodo Concept DOI `10.5281/zenodo.20327987` always resolves to the latest archived release (`v2.0.0`); the historical initial-submission snapshot (`v1.0.0`) remains permanently preserved at DOI `10.5281/zenodo.20327988` and Git tag `v1.0.0`.
 
 ---
 

@@ -2,17 +2,24 @@ cff-version: 1.2.0
 title: "Selection-filtered predictive redeployment for dynamic multi-objective evolutionary optimization (PRR-NSGA-II)"
 message: "If you use this software or experimental verification code, please cite this repository and the archived Zenodo release."
 type: software
-doi: 10.5281/zenodo.20327988
-url: "https://doi.org/10.5281/zenodo.20327988"
+doi: 10.5281/zenodo.20327987
+url: "https://doi.org/10.5281/zenodo.20327987"
 repository-code: "https://github.com/ErcanErkalkan/Memory-Assisted-Predictive-Redeployment"
 version: "2.0.0"
 date-released: 2026-12-05
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20327987"
+    description: "Zenodo Concept DOI representing all archived versions (always resolves to the latest release)"
+  - type: doi
+    value: "10.5281/zenodo.20327988"
+    description: "Zenodo version DOI for initial submission release v1.0.0"
 authors:
   - family-names: Erkalkan
     given-names: Ercan
-    orcid: "https://orcid.org/0000-0001-9259-7112"
+    orcid: "0000-0001-9259-7112"
     affiliation: "Department of Computer Technologies, Vocational School of Technical Sciences, Marmara University, Istanbul, Türkiye"
-abstract: "Unified post-revision codebase, experimental protocols, CEC 2018 DF1-DF14 cross-validation, matched-FE dynamic multi-objective comparators (pymoo NSGA-II/D-NSGA-II and Apache-2.0 FlexDMO PPS), statistical verification suite, and unit tests for selection-filtered predictive redeployment."
+abstract: "Unified post-revision codebase, frozen experimental protocols, CEC 2018 DF1-DF14 cross-validation, matched-FE dynamic multi-objective comparators (pymoo NSGA-II/D-NSGA-II and Apache-2.0 FlexDMO PPS), independent statistical verification suite, and unit tests for selection-filtered predictive redeployment."
 keywords:
   - dynamic multi-objective optimization
   - evolutionary computation
@@ -20,5 +27,6 @@ keywords:
   - predictive redeployment
   - bounded memory
   - NSGA-II
+  - matched evaluation budget
   - reproducibility
 license: MIT
