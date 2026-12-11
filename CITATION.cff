@@ -2,18 +2,21 @@ cff-version: 1.2.0
 title: "Selection-filtered predictive redeployment for dynamic multi-objective evolutionary optimization (PRR-NSGA-II)"
 message: "If you use this software or experimental verification code, please cite this repository and the archived Zenodo release."
 type: software
-doi: 10.5281/zenodo.20327987
-url: "https://doi.org/10.5281/zenodo.20327987"
+doi: 10.5281/zenodo.24859714
+url: "https://doi.org/10.5281/zenodo.24859714"
 repository-code: "https://github.com/ErcanErkalkan/Memory-Assisted-Predictive-Redeployment"
 version: "2.0.0"
 date-released: 2026-12-05
 identifiers:
   - type: doi
     value: "10.5281/zenodo.20327987"
-    description: "Previously recorded Zenodo concept DOI; current archive resolution not independently confirmed"
+    description: "Zenodo concept DOI (author-provided publication record; direct retrieval pending)"
   - type: doi
     value: "10.5281/zenodo.20327988"
     description: "Previously recorded DOI for initial release v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25090534"
+    description: "Related v2.1.0 verification and evidence package; published 2026-12-11 per author-provided record; deposit checksums pending"
 authors:
   - family-names: Erkalkan
     given-names: Ercan

@@ -1,6 +1,6 @@
 # Verification scope — 11 December 2026
 
-Status: technical documentation update; the previously published v2.0.0 code and frozen protocols remain unchanged. No new archival release or DOI is asserted. Automated checks were AI-assisted; independent human validation remains outstanding.
+Status: technical documentation update; the previously published v2.0.0 code and frozen protocols remain unchanged. The author-provided Zenodo publication confirmation records v2.1.0 (11 December 2026), DOI 10.5281/zenodo.25090534. Direct record retrieval and deposited-file checksum comparison remain pending; this is a related evidence release, not a new GitHub software tag. Automated checks were AI-assisted; independent human validation remains outstanding.
 
 | Evidence | Verified scope |
 | --- | --- |
