@@ -21,6 +21,11 @@ from typing import Dict, List, Tuple
 import numpy as np
 import pandas as pd
 
+if __package__:
+    from .ranking import front_ranks_2d
+else:
+    from ranking import front_ranks_2d
+
 try:
     from scipy.stats import mannwhitneyu, friedmanchisquare
 except Exception:  # pragma: no cover
@@ -379,25 +384,6 @@ def reference_front(scenario: str, state: int, states: int, n: int = 300) -> np.
     if base == "APP-RESOURCE":
         xs[:, 1:] = np.linspace(sh - 0.08, sh + 0.08, 9)
     return eval_objectives(xs, scenario, state, states, count=False)
-
-def front_ranks_2d(F: np.ndarray) -> np.ndarray:
-    # Efficient non-dominated layer assignment for two minimization objectives.
-    order = np.lexsort((F[:, 1], F[:, 0]))
-    ranks = np.zeros(len(F), dtype=int)
-    last_f2: List[float] = []
-    for idx in order:
-        y = F[idx, 1]
-        placed = False
-        for r in range(len(last_f2)):
-            if y < last_f2[r] - 1e-12:
-                ranks[idx] = r
-                last_f2[r] = y
-                placed = True
-                break
-        if not placed:
-            ranks[idx] = len(last_f2)
-            last_f2.append(y)
-    return ranks
 
 def crowding_distance(F: np.ndarray, ranks: np.ndarray) -> np.ndarray:
     n = len(F)

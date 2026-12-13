@@ -1,1682 +1,1682 @@
 [
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56400,
-    "arm":"direct",
-    "wall_seconds":0.3521203999,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56400,
+    "arm": "direct",
+    "wall_seconds": 0.09836274499957653,
+    "cpu_seconds": 0.098361901
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56400,
-    "arm":"filtered",
-    "wall_seconds":0.3300588001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56400,
+    "arm": "filtered",
+    "wall_seconds": 0.10288085999991381,
+    "cpu_seconds": 0.102875645
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56400,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3376231,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56400,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09834738700010348,
+    "cpu_seconds": 0.09834464100000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56400,
-    "arm":"memory_random",
-    "wall_seconds":0.3405628002,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56400,
+    "arm": "memory_random",
+    "wall_seconds": 0.12292408799976329,
+    "cpu_seconds": 0.12292156600000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56401,
-    "arm":"direct",
-    "wall_seconds":0.3527585999,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56401,
+    "arm": "direct",
+    "wall_seconds": 0.12473632599994744,
+    "cpu_seconds": 0.12459525800000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56401,
-    "arm":"filtered",
-    "wall_seconds":0.3320301999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56401,
+    "arm": "filtered",
+    "wall_seconds": 0.14325339700008044,
+    "cpu_seconds": 0.143247815
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56401,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3374558,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56401,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.13209033300017836,
+    "cpu_seconds": 0.131857377
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56401,
-    "arm":"memory_random",
-    "wall_seconds":0.3369791,
-    "cpu_seconds":0.234375
+    "scenario": "APP-RESOURCE",
+    "seed": 56401,
+    "arm": "memory_random",
+    "wall_seconds": 0.12825206700017588,
+    "cpu_seconds": 0.12824994300000003
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56402,
-    "arm":"direct",
-    "wall_seconds":0.3540455,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56402,
+    "arm": "direct",
+    "wall_seconds": 0.12821255600010772,
+    "cpu_seconds": 0.128092579
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56402,
-    "arm":"filtered",
-    "wall_seconds":0.3372275999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56402,
+    "arm": "filtered",
+    "wall_seconds": 0.1518720359999861,
+    "cpu_seconds": 0.15186348800000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56402,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3301621,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56402,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.13106463499980237,
+    "cpu_seconds": 0.13106061999999996
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56402,
-    "arm":"memory_random",
-    "wall_seconds":0.3625232999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-RESOURCE",
+    "seed": 56402,
+    "arm": "memory_random",
+    "wall_seconds": 0.12619379699981437,
+    "cpu_seconds": 0.12610017100000004
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56403,
-    "arm":"direct",
-    "wall_seconds":0.3586410999,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56403,
+    "arm": "direct",
+    "wall_seconds": 0.10983855599988601,
+    "cpu_seconds": 0.109836339
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56403,
-    "arm":"filtered",
-    "wall_seconds":0.3264176999,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56403,
+    "arm": "filtered",
+    "wall_seconds": 0.1270985680002923,
+    "cpu_seconds": 0.12709072100000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56403,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3417395002,
-    "cpu_seconds":0.328125
+    "scenario": "APP-RESOURCE",
+    "seed": 56403,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10562865599968063,
+    "cpu_seconds": 0.10562695799999999
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56403,
-    "arm":"memory_random",
-    "wall_seconds":0.3459354001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56403,
+    "arm": "memory_random",
+    "wall_seconds": 0.12538324299976011,
+    "cpu_seconds": 0.125338636
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56404,
-    "arm":"direct",
-    "wall_seconds":0.381574,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56404,
+    "arm": "direct",
+    "wall_seconds": 0.12681614700022692,
+    "cpu_seconds": 0.125985731
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56404,
-    "arm":"filtered",
-    "wall_seconds":0.3407876,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56404,
+    "arm": "filtered",
+    "wall_seconds": 0.15145488600001045,
+    "cpu_seconds": 0.15140141999999998
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56404,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3315620001,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56404,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.13106487499999275,
+    "cpu_seconds": 0.13106062999999996
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56404,
-    "arm":"memory_random",
-    "wall_seconds":0.3746165999,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56404,
+    "arm": "memory_random",
+    "wall_seconds": 0.1261326049998388,
+    "cpu_seconds": 0.126131567
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56405,
-    "arm":"direct",
-    "wall_seconds":0.3428423,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56405,
+    "arm": "direct",
+    "wall_seconds": 0.15726240300000427,
+    "cpu_seconds": 0.15720161600000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56405,
-    "arm":"filtered",
-    "wall_seconds":0.3337923002,
-    "cpu_seconds":0.234375
+    "scenario": "APP-RESOURCE",
+    "seed": 56405,
+    "arm": "filtered",
+    "wall_seconds": 0.1524620430000141,
+    "cpu_seconds": 0.15226099599999998
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56405,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3227676,
-    "cpu_seconds":0.328125
+    "scenario": "APP-RESOURCE",
+    "seed": 56405,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.13264690500000142,
+    "cpu_seconds": 0.132351783
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56405,
-    "arm":"memory_random",
-    "wall_seconds":0.3301307,
-    "cpu_seconds":0.234375
+    "scenario": "APP-RESOURCE",
+    "seed": 56405,
+    "arm": "memory_random",
+    "wall_seconds": 0.11923201099989456,
+    "cpu_seconds": 0.119229586
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56406,
-    "arm":"direct",
-    "wall_seconds":0.3433864,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56406,
+    "arm": "direct",
+    "wall_seconds": 0.10309472300014022,
+    "cpu_seconds": 0.10308916300000004
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56406,
-    "arm":"filtered",
-    "wall_seconds":0.3339352,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56406,
+    "arm": "filtered",
+    "wall_seconds": 0.12973352399967553,
+    "cpu_seconds": 0.12881203999999996
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56406,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3304693999,
-    "cpu_seconds":0.328125
+    "scenario": "APP-RESOURCE",
+    "seed": 56406,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11522269399983998,
+    "cpu_seconds": 0.11520823599999996
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56406,
-    "arm":"memory_random",
-    "wall_seconds":0.335984,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56406,
+    "arm": "memory_random",
+    "wall_seconds": 0.12228108699991935,
+    "cpu_seconds": 0.12227904899999997
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56407,
-    "arm":"direct",
-    "wall_seconds":0.3500130998,
-    "cpu_seconds":0.328125
+    "scenario": "APP-RESOURCE",
+    "seed": 56407,
+    "arm": "direct",
+    "wall_seconds": 0.11864996100030112,
+    "cpu_seconds": 0.11864897100000005
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56407,
-    "arm":"filtered",
-    "wall_seconds":0.3296414001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56407,
+    "arm": "filtered",
+    "wall_seconds": 0.1228993999998238,
+    "cpu_seconds": 0.12289643799999994
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56407,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3286844001,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56407,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11864493399980347,
+    "cpu_seconds": 0.11864263199999991
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56407,
-    "arm":"memory_random",
-    "wall_seconds":0.3175442,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56407,
+    "arm": "memory_random",
+    "wall_seconds": 0.12370911300013177,
+    "cpu_seconds": 0.12369763199999995
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56408,
-    "arm":"direct",
-    "wall_seconds":0.3411788,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56408,
+    "arm": "direct",
+    "wall_seconds": 0.12398488999997426,
+    "cpu_seconds": 0.12398260699999997
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56408,
-    "arm":"filtered",
-    "wall_seconds":0.3367871998,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56408,
+    "arm": "filtered",
+    "wall_seconds": 0.11089582799968412,
+    "cpu_seconds": 0.11089306799999998
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56408,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3263644001,
-    "cpu_seconds":0.234375
+    "scenario": "APP-RESOURCE",
+    "seed": 56408,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.1266590640002505,
+    "cpu_seconds": 0.12663256899999997
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56408,
-    "arm":"memory_random",
-    "wall_seconds":0.3260905999,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56408,
+    "arm": "memory_random",
+    "wall_seconds": 0.12203889000011259,
+    "cpu_seconds": 0.12202638300000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56409,
-    "arm":"direct",
-    "wall_seconds":0.3537319,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56409,
+    "arm": "direct",
+    "wall_seconds": 0.09064007000006313,
+    "cpu_seconds": 0.09063995800000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56409,
-    "arm":"filtered",
-    "wall_seconds":0.3165740001,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56409,
+    "arm": "filtered",
+    "wall_seconds": 0.09999262800010911,
+    "cpu_seconds": 0.09999101900000007
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56409,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3518669,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56409,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.08743208399982905,
+    "cpu_seconds": 0.08742018200000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56409,
-    "arm":"memory_random",
-    "wall_seconds":0.3365250002,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56409,
+    "arm": "memory_random",
+    "wall_seconds": 0.08801283200000398,
+    "cpu_seconds": 0.08801134299999991
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56410,
-    "arm":"direct",
-    "wall_seconds":0.3229953998,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56410,
+    "arm": "direct",
+    "wall_seconds": 0.09972602500010908,
+    "cpu_seconds": 0.099061764
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56410,
-    "arm":"filtered",
-    "wall_seconds":0.3280367001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56410,
+    "arm": "filtered",
+    "wall_seconds": 0.10833322700000281,
+    "cpu_seconds": 0.10832933899999997
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56410,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3351537001,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56410,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.08741950500007079,
+    "cpu_seconds": 0.08741751899999994
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56410,
-    "arm":"memory_random",
-    "wall_seconds":0.3348441001,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56410,
+    "arm": "memory_random",
+    "wall_seconds": 0.1081088579999232,
+    "cpu_seconds": 0.10810861999999999
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56411,
-    "arm":"direct",
-    "wall_seconds":0.3303057,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56411,
+    "arm": "direct",
+    "wall_seconds": 0.11033006300021952,
+    "cpu_seconds": 0.1103289970000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56411,
-    "arm":"filtered",
-    "wall_seconds":0.3240007001,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56411,
+    "arm": "filtered",
+    "wall_seconds": 0.08600219400022979,
+    "cpu_seconds": 0.085966247
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56411,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3432891001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56411,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09351990000004662,
+    "cpu_seconds": 0.09341694500000008
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56411,
-    "arm":"memory_random",
-    "wall_seconds":0.3051150001,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56411,
+    "arm": "memory_random",
+    "wall_seconds": 0.1132732890000625,
+    "cpu_seconds": 0.11326281800000004
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56412,
-    "arm":"direct",
-    "wall_seconds":0.3232489999,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56412,
+    "arm": "direct",
+    "wall_seconds": 0.1228196800002479,
+    "cpu_seconds": 0.12281613799999991
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56412,
-    "arm":"filtered",
-    "wall_seconds":0.3393742999,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56412,
+    "arm": "filtered",
+    "wall_seconds": 0.1200245879999784,
+    "cpu_seconds": 0.12002193699999997
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56412,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3387326999,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56412,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09946436000018366,
+    "cpu_seconds": 0.0994629119999999
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56412,
-    "arm":"memory_random",
-    "wall_seconds":0.3225563001,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56412,
+    "arm": "memory_random",
+    "wall_seconds": 0.08737994499961133,
+    "cpu_seconds": 0.0873779090000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56413,
-    "arm":"direct",
-    "wall_seconds":0.3308645,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56413,
+    "arm": "direct",
+    "wall_seconds": 0.102509079000356,
+    "cpu_seconds": 0.10250616499999987
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56413,
-    "arm":"filtered",
-    "wall_seconds":0.3185409,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56413,
+    "arm": "filtered",
+    "wall_seconds": 0.09041356800025824,
+    "cpu_seconds": 0.09041343099999999
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56413,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3281651,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56413,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.0911488689998805,
+    "cpu_seconds": 0.09114672300000004
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56413,
-    "arm":"memory_random",
-    "wall_seconds":0.3163622001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56413,
+    "arm": "memory_random",
+    "wall_seconds": 0.09045229599996674,
+    "cpu_seconds": 0.09045020600000009
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56414,
-    "arm":"direct",
-    "wall_seconds":0.3170815001,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56414,
+    "arm": "direct",
+    "wall_seconds": 0.09074757300004421,
+    "cpu_seconds": 0.09074633799999998
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56414,
-    "arm":"filtered",
-    "wall_seconds":0.3202175,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56414,
+    "arm": "filtered",
+    "wall_seconds": 0.12978887799999939,
+    "cpu_seconds": 0.12977685699999997
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56414,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3368853,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56414,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10729143800017482,
+    "cpu_seconds": 0.10666259100000008
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56414,
-    "arm":"memory_random",
-    "wall_seconds":0.3144558,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56414,
+    "arm": "memory_random",
+    "wall_seconds": 0.09602394200010167,
+    "cpu_seconds": 0.09602141500000005
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56415,
-    "arm":"direct",
-    "wall_seconds":0.3856142,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56415,
+    "arm": "direct",
+    "wall_seconds": 0.08695093699998324,
+    "cpu_seconds": 0.08694736800000014
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56415,
-    "arm":"filtered",
-    "wall_seconds":0.3921755,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56415,
+    "arm": "filtered",
+    "wall_seconds": 0.12770597200005795,
+    "cpu_seconds": 0.1277029890000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56415,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3336797,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56415,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09339811599966197,
+    "cpu_seconds": 0.09339723599999994
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56415,
-    "arm":"memory_random",
-    "wall_seconds":0.3722190999,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56415,
+    "arm": "memory_random",
+    "wall_seconds": 0.09020892899980026,
+    "cpu_seconds": 0.09020658399999992
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56416,
-    "arm":"direct",
-    "wall_seconds":0.3875593999,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56416,
+    "arm": "direct",
+    "wall_seconds": 0.09409185899994554,
+    "cpu_seconds": 0.09405722399999994
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56416,
-    "arm":"filtered",
-    "wall_seconds":0.4028806002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-RESOURCE",
+    "seed": 56416,
+    "arm": "filtered",
+    "wall_seconds": 0.09052434500017625,
+    "cpu_seconds": 0.09038838399999993
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56416,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3489802,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56416,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11591064300000653,
+    "cpu_seconds": 0.11581663099999995
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56416,
-    "arm":"memory_random",
-    "wall_seconds":0.3397473998,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56416,
+    "arm": "memory_random",
+    "wall_seconds": 0.10242192299983799,
+    "cpu_seconds": 0.10241871999999996
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56417,
-    "arm":"direct",
-    "wall_seconds":0.3885547,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56417,
+    "arm": "direct",
+    "wall_seconds": 0.09910953300004621,
+    "cpu_seconds": 0.09910794200000006
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56417,
-    "arm":"filtered",
-    "wall_seconds":0.4333448,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56417,
+    "arm": "filtered",
+    "wall_seconds": 0.12146659499967427,
+    "cpu_seconds": 0.12146575700000017
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56417,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3520128001,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56417,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10255175400016014,
+    "cpu_seconds": 0.10254902900000018
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56417,
-    "arm":"memory_random",
-    "wall_seconds":0.3573588,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56417,
+    "arm": "memory_random",
+    "wall_seconds": 0.12116113900037817,
+    "cpu_seconds": 0.12115999699999991
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56418,
-    "arm":"direct",
-    "wall_seconds":0.3955709999,
-    "cpu_seconds":0.328125
+    "scenario": "APP-RESOURCE",
+    "seed": 56418,
+    "arm": "direct",
+    "wall_seconds": 0.12232097699961741,
+    "cpu_seconds": 0.12232039000000006
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56418,
-    "arm":"filtered",
-    "wall_seconds":0.3567993999,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56418,
+    "arm": "filtered",
+    "wall_seconds": 0.09126753800001097,
+    "cpu_seconds": 0.09126526000000013
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56418,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3302968,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56418,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10743858599971645,
+    "cpu_seconds": 0.10743692500000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56418,
-    "arm":"memory_random",
-    "wall_seconds":0.3508089001,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56418,
+    "arm": "memory_random",
+    "wall_seconds": 0.12088839800026108,
+    "cpu_seconds": 0.12088664900000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56419,
-    "arm":"direct",
-    "wall_seconds":0.3776127999,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56419,
+    "arm": "direct",
+    "wall_seconds": 0.09749622599974828,
+    "cpu_seconds": 0.097493088
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56419,
-    "arm":"filtered",
-    "wall_seconds":0.4051393999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56419,
+    "arm": "filtered",
+    "wall_seconds": 0.1225296019997586,
+    "cpu_seconds": 0.12252740900000014
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56419,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3295757999,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56419,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.12516852500039022,
+    "cpu_seconds": 0.12516634000000004
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56419,
-    "arm":"memory_random",
-    "wall_seconds":0.3377010999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56419,
+    "arm": "memory_random",
+    "wall_seconds": 0.09434865200000786,
+    "cpu_seconds": 0.09434729100000006
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56420,
-    "arm":"direct",
-    "wall_seconds":0.3005218001,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56420,
+    "arm": "direct",
+    "wall_seconds": 0.09221195400004945,
+    "cpu_seconds": 0.09220904600000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56420,
-    "arm":"filtered",
-    "wall_seconds":0.3134003999,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56420,
+    "arm": "filtered",
+    "wall_seconds": 0.09086225700002615,
+    "cpu_seconds": 0.09086117799999993
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56420,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3170944999,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56420,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10635762299989437,
+    "cpu_seconds": 0.10634847799999991
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56420,
-    "arm":"memory_random",
-    "wall_seconds":0.2994452999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56420,
+    "arm": "memory_random",
+    "wall_seconds": 0.11890526699971815,
+    "cpu_seconds": 0.11890296900000008
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56421,
-    "arm":"direct",
-    "wall_seconds":0.3023029,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56421,
+    "arm": "direct",
+    "wall_seconds": 0.10275305799996204,
+    "cpu_seconds": 0.10275031899999987
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56421,
-    "arm":"filtered",
-    "wall_seconds":0.3020476999,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56421,
+    "arm": "filtered",
+    "wall_seconds": 0.11556121500007066,
+    "cpu_seconds": 0.11528692299999999
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56421,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3064160999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56421,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.08976165600006425,
+    "cpu_seconds": 0.08969649199999985
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56421,
-    "arm":"memory_random",
-    "wall_seconds":0.2969146001,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56421,
+    "arm": "memory_random",
+    "wall_seconds": 0.089163400000416,
+    "cpu_seconds": 0.08916085500000004
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56422,
-    "arm":"direct",
-    "wall_seconds":0.2918432001,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56422,
+    "arm": "direct",
+    "wall_seconds": 0.10029540000005,
+    "cpu_seconds": 0.10029294199999983
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56422,
-    "arm":"filtered",
-    "wall_seconds":0.297032,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56422,
+    "arm": "filtered",
+    "wall_seconds": 0.12682286800009024,
+    "cpu_seconds": 0.12682091499999992
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56422,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3153047999,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56422,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.104838338999798,
+    "cpu_seconds": 0.10483598999999977
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56422,
-    "arm":"memory_random",
-    "wall_seconds":0.2960029,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56422,
+    "arm": "memory_random",
+    "wall_seconds": 0.13242484400007015,
+    "cpu_seconds": 0.13242267399999985
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56423,
-    "arm":"direct",
-    "wall_seconds":0.3053181001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56423,
+    "arm": "direct",
+    "wall_seconds": 0.11755538800025533,
+    "cpu_seconds": 0.11755166699999986
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56423,
-    "arm":"filtered",
-    "wall_seconds":0.3060778,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56423,
+    "arm": "filtered",
+    "wall_seconds": 0.10791995299996415,
+    "cpu_seconds": 0.10791795700000018
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56423,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3084364999,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56423,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09325487399974008,
+    "cpu_seconds": 0.09320369700000009
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56423,
-    "arm":"memory_random",
-    "wall_seconds":0.2992199,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56423,
+    "arm": "memory_random",
+    "wall_seconds": 0.0874750079997284,
+    "cpu_seconds": 0.08747180999999982
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56424,
-    "arm":"direct",
-    "wall_seconds":0.2919938001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56424,
+    "arm": "direct",
+    "wall_seconds": 0.09295618199985256,
+    "cpu_seconds": 0.09295516699999995
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56424,
-    "arm":"filtered",
-    "wall_seconds":0.2994571,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56424,
+    "arm": "filtered",
+    "wall_seconds": 0.09230934600009277,
+    "cpu_seconds": 0.09229667700000022
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56424,
-    "arm":"local_rank_control",
-    "wall_seconds":0.311642,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56424,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09425279000015507,
+    "cpu_seconds": 0.09424974600000002
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56424,
-    "arm":"memory_random",
-    "wall_seconds":0.3010004,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56424,
+    "arm": "memory_random",
+    "wall_seconds": 0.08902079000017693,
+    "cpu_seconds": 0.08901988499999991
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56425,
-    "arm":"direct",
-    "wall_seconds":0.308734,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56425,
+    "arm": "direct",
+    "wall_seconds": 0.12683310600004916,
+    "cpu_seconds": 0.12682849600000035
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56425,
-    "arm":"filtered",
-    "wall_seconds":0.3048814,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56425,
+    "arm": "filtered",
+    "wall_seconds": 0.10007156700021369,
+    "cpu_seconds": 0.10004978500000017
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56425,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2939052999,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56425,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.08835441400015043,
+    "cpu_seconds": 0.08835263199999988
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56425,
-    "arm":"memory_random",
-    "wall_seconds":0.2984211999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56425,
+    "arm": "memory_random",
+    "wall_seconds": 0.09873197400020217,
+    "cpu_seconds": 0.09872898799999996
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56426,
-    "arm":"direct",
-    "wall_seconds":0.3162230002,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56426,
+    "arm": "direct",
+    "wall_seconds": 0.12036898499991366,
+    "cpu_seconds": 0.12031411100000033
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56426,
-    "arm":"filtered",
-    "wall_seconds":0.3073529,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56426,
+    "arm": "filtered",
+    "wall_seconds": 0.09472062700024253,
+    "cpu_seconds": 0.09450834199999991
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56426,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3077630999,
-    "cpu_seconds":0.25
+    "scenario": "APP-RESOURCE",
+    "seed": 56426,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10897470999998404,
+    "cpu_seconds": 0.10891450100000011
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56426,
-    "arm":"memory_random",
-    "wall_seconds":0.3018999998,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56426,
+    "arm": "memory_random",
+    "wall_seconds": 0.08372815899974739,
+    "cpu_seconds": 0.08372684100000027
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56427,
-    "arm":"direct",
-    "wall_seconds":0.305622,
-    "cpu_seconds":0.296875
+    "scenario": "APP-RESOURCE",
+    "seed": 56427,
+    "arm": "direct",
+    "wall_seconds": 0.10166561300002286,
+    "cpu_seconds": 0.1016624880000001
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56427,
-    "arm":"filtered",
-    "wall_seconds":0.3040412001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56427,
+    "arm": "filtered",
+    "wall_seconds": 0.09299991800025964,
+    "cpu_seconds": 0.09298956800000013
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56427,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3120101001,
-    "cpu_seconds":0.3125
+    "scenario": "APP-RESOURCE",
+    "seed": 56427,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11507463199995982,
+    "cpu_seconds": 0.11507301499999967
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56427,
-    "arm":"memory_random",
-    "wall_seconds":0.3075605,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56427,
+    "arm": "memory_random",
+    "wall_seconds": 0.09753676899981656,
+    "cpu_seconds": 0.09753541099999996
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56428,
-    "arm":"direct",
-    "wall_seconds":0.3084305001,
-    "cpu_seconds":0.265625
+    "scenario": "APP-RESOURCE",
+    "seed": 56428,
+    "arm": "direct",
+    "wall_seconds": 0.11049047300002712,
+    "cpu_seconds": 0.110489222
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56428,
-    "arm":"filtered",
-    "wall_seconds":0.3112575,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56428,
+    "arm": "filtered",
+    "wall_seconds": 0.12019517299995641,
+    "cpu_seconds": 0.12018479799999993
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56428,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3123025,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56428,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10670224799969219,
+    "cpu_seconds": 0.10670015100000008
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56428,
-    "arm":"memory_random",
-    "wall_seconds":0.2964642001,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56428,
+    "arm": "memory_random",
+    "wall_seconds": 0.08292845100004342,
+    "cpu_seconds": 0.08292866200000004
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56429,
-    "arm":"direct",
-    "wall_seconds":0.3132906,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56429,
+    "arm": "direct",
+    "wall_seconds": 0.09449508199986667,
+    "cpu_seconds": 0.09449394499999997
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56429,
-    "arm":"filtered",
-    "wall_seconds":0.3147831999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56429,
+    "arm": "filtered",
+    "wall_seconds": 0.12316980500008867,
+    "cpu_seconds": 0.12316622999999982
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56429,
-    "arm":"local_rank_control",
-    "wall_seconds":0.3053412999,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56429,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.12462706499991327,
+    "cpu_seconds": 0.12462366199999986
   },
   {
-    "scenario":"APP-RESOURCE",
-    "seed":56429,
-    "arm":"memory_random",
-    "wall_seconds":0.2945727,
-    "cpu_seconds":0.28125
+    "scenario": "APP-RESOURCE",
+    "seed": 56429,
+    "arm": "memory_random",
+    "wall_seconds": 0.11830825300012293,
+    "cpu_seconds": 0.11830467899999997
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56400,
-    "arm":"direct",
-    "wall_seconds":0.2335991,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56400,
+    "arm": "direct",
+    "wall_seconds": 0.1204115189998447,
+    "cpu_seconds": 0.12040717000000001
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56400,
-    "arm":"filtered",
-    "wall_seconds":0.2413403001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56400,
+    "arm": "filtered",
+    "wall_seconds": 0.12155031999964194,
+    "cpu_seconds": 0.12154764900000004
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56400,
-    "arm":"local_rank_control",
-    "wall_seconds":0.236726,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56400,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.12434494900026039,
+    "cpu_seconds": 0.12431818700000008
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56400,
-    "arm":"memory_random",
-    "wall_seconds":0.2347847999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56400,
+    "arm": "memory_random",
+    "wall_seconds": 0.12626211899987538,
+    "cpu_seconds": 0.1262599040000003
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56401,
-    "arm":"direct",
-    "wall_seconds":0.2307223999,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56401,
+    "arm": "direct",
+    "wall_seconds": 0.11504693999995652,
+    "cpu_seconds": 0.11504369100000034
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56401,
-    "arm":"filtered",
-    "wall_seconds":0.2476377999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56401,
+    "arm": "filtered",
+    "wall_seconds": 0.08940536099999008,
+    "cpu_seconds": 0.08940356700000018
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56401,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2374046,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56401,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10357897299991237,
+    "cpu_seconds": 0.1035821480000001
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56401,
-    "arm":"memory_random",
-    "wall_seconds":0.2316629998,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56401,
+    "arm": "memory_random",
+    "wall_seconds": 0.08126330699997197,
+    "cpu_seconds": 0.08126287100000029
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56402,
-    "arm":"direct",
-    "wall_seconds":0.2438641,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56402,
+    "arm": "direct",
+    "wall_seconds": 0.10412404699991384,
+    "cpu_seconds": 0.10403180799999978
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56402,
-    "arm":"filtered",
-    "wall_seconds":0.2590395999,
-    "cpu_seconds":0.25
+    "scenario": "APP-SCHEDULING",
+    "seed": 56402,
+    "arm": "filtered",
+    "wall_seconds": 0.1227805379999154,
+    "cpu_seconds": 0.12268462300000005
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56402,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2334769999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56402,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10974463299999115,
+    "cpu_seconds": 0.10972729199999964
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56402,
-    "arm":"memory_random",
-    "wall_seconds":0.2255427002,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56402,
+    "arm": "memory_random",
+    "wall_seconds": 0.08531889100004264,
+    "cpu_seconds": 0.08526946299999993
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56403,
-    "arm":"direct",
-    "wall_seconds":0.2408612,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56403,
+    "arm": "direct",
+    "wall_seconds": 0.12112201200034178,
+    "cpu_seconds": 0.12111893100000026
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56403,
-    "arm":"filtered",
-    "wall_seconds":0.2492270002,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56403,
+    "arm": "filtered",
+    "wall_seconds": 0.12353963299983661,
+    "cpu_seconds": 0.12353561999999974
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56403,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2334415,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56403,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.1108010979996834,
+    "cpu_seconds": 0.1107988879999997
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56403,
-    "arm":"memory_random",
-    "wall_seconds":0.2302243998,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56403,
+    "arm": "memory_random",
+    "wall_seconds": 0.11685018200023478,
+    "cpu_seconds": 0.116847908
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56404,
-    "arm":"direct",
-    "wall_seconds":0.2433420001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56404,
+    "arm": "direct",
+    "wall_seconds": 0.09012757099981172,
+    "cpu_seconds": 0.0901254920000003
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56404,
-    "arm":"filtered",
-    "wall_seconds":0.2370867,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56404,
+    "arm": "filtered",
+    "wall_seconds": 0.11818069699984335,
+    "cpu_seconds": 0.11817873599999995
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56404,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2431732002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56404,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.1271251969997138,
+    "cpu_seconds": 0.1271224740000001
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56404,
-    "arm":"memory_random",
-    "wall_seconds":0.2338856999,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56404,
+    "arm": "memory_random",
+    "wall_seconds": 0.11448661800022819,
+    "cpu_seconds": 0.11448493299999996
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56405,
-    "arm":"direct",
-    "wall_seconds":0.2269573,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56405,
+    "arm": "direct",
+    "wall_seconds": 0.09756369000024279,
+    "cpu_seconds": 0.09756292199999983
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56405,
-    "arm":"filtered",
-    "wall_seconds":0.2279868999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56405,
+    "arm": "filtered",
+    "wall_seconds": 0.11507489699988582,
+    "cpu_seconds": 0.11507078599999998
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56405,
-    "arm":"local_rank_control",
-    "wall_seconds":0.230702,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56405,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11419324000007691,
+    "cpu_seconds": 0.11414655500000004
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56405,
-    "arm":"memory_random",
-    "wall_seconds":0.2209595998,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56405,
+    "arm": "memory_random",
+    "wall_seconds": 0.09795698900006755,
+    "cpu_seconds": 0.0979555310000002
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56406,
-    "arm":"direct",
-    "wall_seconds":0.2223690001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56406,
+    "arm": "direct",
+    "wall_seconds": 0.12351059000002351,
+    "cpu_seconds": 0.12348090799999989
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56406,
-    "arm":"filtered",
-    "wall_seconds":0.2266290002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56406,
+    "arm": "filtered",
+    "wall_seconds": 0.1223863820000588,
+    "cpu_seconds": 0.12237333900000014
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56406,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2369889999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56406,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.12787034200027847,
+    "cpu_seconds": 0.12786714300000002
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56406,
-    "arm":"memory_random",
-    "wall_seconds":0.2212691,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56406,
+    "arm": "memory_random",
+    "wall_seconds": 0.12198923100004322,
+    "cpu_seconds": 0.1219865630000001
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56407,
-    "arm":"direct",
-    "wall_seconds":0.2228707999,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56407,
+    "arm": "direct",
+    "wall_seconds": 0.08474543399961476,
+    "cpu_seconds": 0.08473620399999993
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56407,
-    "arm":"filtered",
-    "wall_seconds":0.2246481001,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56407,
+    "arm": "filtered",
+    "wall_seconds": 0.09136202999980014,
+    "cpu_seconds": 0.09136007700000004
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56407,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2284672,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56407,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.1387323290000495,
+    "cpu_seconds": 0.1387305600000004
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56407,
-    "arm":"memory_random",
-    "wall_seconds":0.2191776,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56407,
+    "arm": "memory_random",
+    "wall_seconds": 0.09543930700010606,
+    "cpu_seconds": 0.09522806800000039
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56408,
-    "arm":"direct",
-    "wall_seconds":0.2209011,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56408,
+    "arm": "direct",
+    "wall_seconds": 0.08242743400023755,
+    "cpu_seconds": 0.08234072700000006
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56408,
-    "arm":"filtered",
-    "wall_seconds":0.2363850998,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56408,
+    "arm": "filtered",
+    "wall_seconds": 0.0812369770001169,
+    "cpu_seconds": 0.0811602180000004
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56408,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2338160002,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56408,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11653125599968917,
+    "cpu_seconds": 0.11648992099999989
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56408,
-    "arm":"memory_random",
-    "wall_seconds":0.2186175999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56408,
+    "arm": "memory_random",
+    "wall_seconds": 0.13409788499984643,
+    "cpu_seconds": 0.13399997699999977
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56409,
-    "arm":"direct",
-    "wall_seconds":0.2212312999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56409,
+    "arm": "direct",
+    "wall_seconds": 0.11905335900019054,
+    "cpu_seconds": 0.11905142099999999
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56409,
-    "arm":"filtered",
-    "wall_seconds":0.2296090999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56409,
+    "arm": "filtered",
+    "wall_seconds": 0.08569793300011952,
+    "cpu_seconds": 0.08568772100000022
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56409,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2381068,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56409,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.12581656100019245,
+    "cpu_seconds": 0.1258152159999999
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56409,
-    "arm":"memory_random",
-    "wall_seconds":0.2220745999,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56409,
+    "arm": "memory_random",
+    "wall_seconds": 0.1254950149996148,
+    "cpu_seconds": 0.12549240500000014
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56410,
-    "arm":"direct",
-    "wall_seconds":0.2372723001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56410,
+    "arm": "direct",
+    "wall_seconds": 0.12234013199986293,
+    "cpu_seconds": 0.12229881900000006
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56410,
-    "arm":"filtered",
-    "wall_seconds":0.2340418999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56410,
+    "arm": "filtered",
+    "wall_seconds": 0.12432427800013102,
+    "cpu_seconds": 0.12431352999999978
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56410,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2268164,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56410,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.12538405900022553,
+    "cpu_seconds": 0.12538034899999984
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56410,
-    "arm":"memory_random",
-    "wall_seconds":0.2262679001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56410,
+    "arm": "memory_random",
+    "wall_seconds": 0.1198880189999727,
+    "cpu_seconds": 0.11984879800000003
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56411,
-    "arm":"direct",
-    "wall_seconds":0.2360783,
-    "cpu_seconds":0.171875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56411,
+    "arm": "direct",
+    "wall_seconds": 0.1268372630001977,
+    "cpu_seconds": 0.12683195099999978
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56411,
-    "arm":"filtered",
-    "wall_seconds":0.2306193998,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56411,
+    "arm": "filtered",
+    "wall_seconds": 0.1268292400000064,
+    "cpu_seconds": 0.12682647299999994
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56411,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2279426001,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56411,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.1271185069999774,
+    "cpu_seconds": 0.12711639399999974
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56411,
-    "arm":"memory_random",
-    "wall_seconds":0.2263825999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56411,
+    "arm": "memory_random",
+    "wall_seconds": 0.12260524199973588,
+    "cpu_seconds": 0.12260181900000022
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56412,
-    "arm":"direct",
-    "wall_seconds":0.2443754,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56412,
+    "arm": "direct",
+    "wall_seconds": 0.12300361400002657,
+    "cpu_seconds": 0.12300334800000012
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56412,
-    "arm":"filtered",
-    "wall_seconds":0.2305888,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56412,
+    "arm": "filtered",
+    "wall_seconds": 0.12621112600027118,
+    "cpu_seconds": 0.12620949400000026
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56412,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2312154002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56412,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10259285499978432,
+    "cpu_seconds": 0.10259052100000021
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56412,
-    "arm":"memory_random",
-    "wall_seconds":0.2272733001,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56412,
+    "arm": "memory_random",
+    "wall_seconds": 0.10820785699979751,
+    "cpu_seconds": 0.10820483800000025
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56413,
-    "arm":"direct",
-    "wall_seconds":0.2330896,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56413,
+    "arm": "direct",
+    "wall_seconds": 0.12156957899969711,
+    "cpu_seconds": 0.12146069500000012
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56413,
-    "arm":"filtered",
-    "wall_seconds":0.2371660999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56413,
+    "arm": "filtered",
+    "wall_seconds": 0.13077548000001116,
+    "cpu_seconds": 0.1305877360000003
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56413,
-    "arm":"local_rank_control",
-    "wall_seconds":0.246482,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56413,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10422926999990523,
+    "cpu_seconds": 0.10421821899999983
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56413,
-    "arm":"memory_random",
-    "wall_seconds":0.2227799001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56413,
+    "arm": "memory_random",
+    "wall_seconds": 0.10032968599989545,
+    "cpu_seconds": 0.10031905699999966
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56414,
-    "arm":"direct",
-    "wall_seconds":0.2335050001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56414,
+    "arm": "direct",
+    "wall_seconds": 0.12322663999975703,
+    "cpu_seconds": 0.12322318500000007
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56414,
-    "arm":"filtered",
-    "wall_seconds":0.2480711001,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56414,
+    "arm": "filtered",
+    "wall_seconds": 0.12523220899993248,
+    "cpu_seconds": 0.12522962400000015
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56414,
-    "arm":"local_rank_control",
-    "wall_seconds":0.244226,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56414,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11314321400004701,
+    "cpu_seconds": 0.11314097700000003
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56414,
-    "arm":"memory_random",
-    "wall_seconds":0.2245511001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56414,
+    "arm": "memory_random",
+    "wall_seconds": 0.09380107900005896,
+    "cpu_seconds": 0.09380186899999998
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56415,
-    "arm":"direct",
-    "wall_seconds":0.2305619998,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56415,
+    "arm": "direct",
+    "wall_seconds": 0.12121003600032054,
+    "cpu_seconds": 0.12120802399999997
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56415,
-    "arm":"filtered",
-    "wall_seconds":0.2242689,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56415,
+    "arm": "filtered",
+    "wall_seconds": 0.12394512599985319,
+    "cpu_seconds": 0.12394358800000038
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56415,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2657488,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56415,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11652423899977293,
+    "cpu_seconds": 0.11652246399999999
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56415,
-    "arm":"memory_random",
-    "wall_seconds":0.2895447998,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56415,
+    "arm": "memory_random",
+    "wall_seconds": 0.11039353299975119,
+    "cpu_seconds": 0.11039393499999983
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56416,
-    "arm":"direct",
-    "wall_seconds":0.2211885001,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56416,
+    "arm": "direct",
+    "wall_seconds": 0.10225723699977607,
+    "cpu_seconds": 0.10225558200000018
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56416,
-    "arm":"filtered",
-    "wall_seconds":0.2278539999,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56416,
+    "arm": "filtered",
+    "wall_seconds": 0.12098787900004027,
+    "cpu_seconds": 0.12098443999999997
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56416,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2501089,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56416,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10214460699990013,
+    "cpu_seconds": 0.10214305300000026
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56416,
-    "arm":"memory_random",
-    "wall_seconds":0.2531526999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56416,
+    "arm": "memory_random",
+    "wall_seconds": 0.10663900800000192,
+    "cpu_seconds": 0.10663475899999986
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56417,
-    "arm":"direct",
-    "wall_seconds":0.2313864001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56417,
+    "arm": "direct",
+    "wall_seconds": 0.09647312300012345,
+    "cpu_seconds": 0.09647318800000004
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56417,
-    "arm":"filtered",
-    "wall_seconds":0.2298173001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56417,
+    "arm": "filtered",
+    "wall_seconds": 0.11117727600003491,
+    "cpu_seconds": 0.1111750279999999
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56417,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2672584001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56417,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09223106899980849,
+    "cpu_seconds": 0.09219320200000025
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56417,
-    "arm":"memory_random",
-    "wall_seconds":0.2670399002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56417,
+    "arm": "memory_random",
+    "wall_seconds": 0.10888906099989981,
+    "cpu_seconds": 0.10888823100000034
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56418,
-    "arm":"direct",
-    "wall_seconds":0.2592267999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56418,
+    "arm": "direct",
+    "wall_seconds": 0.09692176299995481,
+    "cpu_seconds": 0.09690361899999944
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56418,
-    "arm":"filtered",
-    "wall_seconds":0.2315344,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56418,
+    "arm": "filtered",
+    "wall_seconds": 0.13464715500003877,
+    "cpu_seconds": 0.13464444799999997
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56418,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2624588001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56418,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.11659932799966555,
+    "cpu_seconds": 0.11659663400000042
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56418,
-    "arm":"memory_random",
-    "wall_seconds":0.2469129001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56418,
+    "arm": "memory_random",
+    "wall_seconds": 0.08857838400035689,
+    "cpu_seconds": 0.08857590399999982
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56419,
-    "arm":"direct",
-    "wall_seconds":0.2632629999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56419,
+    "arm": "direct",
+    "wall_seconds": 0.08072331299990765,
+    "cpu_seconds": 0.0806954150000001
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56419,
-    "arm":"filtered",
-    "wall_seconds":0.2298312001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56419,
+    "arm": "filtered",
+    "wall_seconds": 0.1327557589997923,
+    "cpu_seconds": 0.13275433299999984
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56419,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2518464001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56419,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10807087400007731,
+    "cpu_seconds": 0.10797030899999971
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56419,
-    "arm":"memory_random",
-    "wall_seconds":0.2554917,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56419,
+    "arm": "memory_random",
+    "wall_seconds": 0.08211039900015749,
+    "cpu_seconds": 0.08211033300000015
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56420,
-    "arm":"direct",
-    "wall_seconds":0.2261103,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56420,
+    "arm": "direct",
+    "wall_seconds": 0.10554592599964963,
+    "cpu_seconds": 0.10553288300000041
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56420,
-    "arm":"filtered",
-    "wall_seconds":0.2249634,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56420,
+    "arm": "filtered",
+    "wall_seconds": 0.09602878199984843,
+    "cpu_seconds": 0.0960176490000002
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56420,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2349913002,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56420,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10081758700016508,
+    "cpu_seconds": 0.10081623700000009
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56420,
-    "arm":"memory_random",
-    "wall_seconds":0.2263402001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56420,
+    "arm": "memory_random",
+    "wall_seconds": 0.11312420100011877,
+    "cpu_seconds": 0.11312114800000028
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56421,
-    "arm":"direct",
-    "wall_seconds":0.2279244999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56421,
+    "arm": "direct",
+    "wall_seconds": 0.09984576900023967,
+    "cpu_seconds": 0.09984367799999916
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56421,
-    "arm":"filtered",
-    "wall_seconds":0.2195061999,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56421,
+    "arm": "filtered",
+    "wall_seconds": 0.09207514399986394,
+    "cpu_seconds": 0.09206610199999998
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56421,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2334233001,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56421,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.1196455879999121,
+    "cpu_seconds": 0.11964230099999984
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56421,
-    "arm":"memory_random",
-    "wall_seconds":0.2209466998,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56421,
+    "arm": "memory_random",
+    "wall_seconds": 0.10447064299978592,
+    "cpu_seconds": 0.1044692490000001
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56422,
-    "arm":"direct",
-    "wall_seconds":0.2261321,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56422,
+    "arm": "direct",
+    "wall_seconds": 0.08023574700018798,
+    "cpu_seconds": 0.08023464900000032
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56422,
-    "arm":"filtered",
-    "wall_seconds":0.2220839001,
-    "cpu_seconds":0.171875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56422,
+    "arm": "filtered",
+    "wall_seconds": 0.10577625999985685,
+    "cpu_seconds": 0.1057134689999999
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56422,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2445741999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56422,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09536087700007556,
+    "cpu_seconds": 0.09535925800000022
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56422,
-    "arm":"memory_random",
-    "wall_seconds":0.2196146999,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56422,
+    "arm": "memory_random",
+    "wall_seconds": 0.09130394499970862,
+    "cpu_seconds": 0.09130094799999977
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56423,
-    "arm":"direct",
-    "wall_seconds":0.2240480001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56423,
+    "arm": "direct",
+    "wall_seconds": 0.10230708700009927,
+    "cpu_seconds": 0.10214512599999992
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56423,
-    "arm":"filtered",
-    "wall_seconds":0.2263396999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56423,
+    "arm": "filtered",
+    "wall_seconds": 0.12053723400003946,
+    "cpu_seconds": 0.1205348009999998
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56423,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2464689999,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56423,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.08264004799957547,
+    "cpu_seconds": 0.0826402719999999
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56423,
-    "arm":"memory_random",
-    "wall_seconds":0.2206130002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56423,
+    "arm": "memory_random",
+    "wall_seconds": 0.10920379900016997,
+    "cpu_seconds": 0.10920014600000005
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56424,
-    "arm":"direct",
-    "wall_seconds":0.2275129999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56424,
+    "arm": "direct",
+    "wall_seconds": 0.07993610599987733,
+    "cpu_seconds": 0.07993532299999995
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56424,
-    "arm":"filtered",
-    "wall_seconds":0.2257043,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56424,
+    "arm": "filtered",
+    "wall_seconds": 0.11405124899965813,
+    "cpu_seconds": 0.11404955999999977
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56424,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2571191001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56424,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.0964458100002048,
+    "cpu_seconds": 0.09644507099999977
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56424,
-    "arm":"memory_random",
-    "wall_seconds":0.2243652998,
-    "cpu_seconds":0.1875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56424,
+    "arm": "memory_random",
+    "wall_seconds": 0.1124491699997634,
+    "cpu_seconds": 0.1124481949999998
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56425,
-    "arm":"direct",
-    "wall_seconds":0.2250618001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56425,
+    "arm": "direct",
+    "wall_seconds": 0.08553049300007842,
+    "cpu_seconds": 0.08552873500000047
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56425,
-    "arm":"filtered",
-    "wall_seconds":0.2348527,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56425,
+    "arm": "filtered",
+    "wall_seconds": 0.10561469599997508,
+    "cpu_seconds": 0.10561344799999972
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56425,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2310017999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56425,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.08698869499994544,
+    "cpu_seconds": 0.08698590600000067
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56425,
-    "arm":"memory_random",
-    "wall_seconds":0.21982,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56425,
+    "arm": "memory_random",
+    "wall_seconds": 0.0847850479999579,
+    "cpu_seconds": 0.0847845670000007
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56426,
-    "arm":"direct",
-    "wall_seconds":0.2244841,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56426,
+    "arm": "direct",
+    "wall_seconds": 0.10678218300017761,
+    "cpu_seconds": 0.10677944000000039
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56426,
-    "arm":"filtered",
-    "wall_seconds":0.2209543001,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56426,
+    "arm": "filtered",
+    "wall_seconds": 0.10031943000012689,
+    "cpu_seconds": 0.10031772900000036
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56426,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2438599002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56426,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09801721800022278,
+    "cpu_seconds": 0.09801391400000004
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56426,
-    "arm":"memory_random",
-    "wall_seconds":0.2215912999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56426,
+    "arm": "memory_random",
+    "wall_seconds": 0.10049340199975632,
+    "cpu_seconds": 0.10049040700000056
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56427,
-    "arm":"direct",
-    "wall_seconds":0.2220145001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56427,
+    "arm": "direct",
+    "wall_seconds": 0.11899781900001472,
+    "cpu_seconds": 0.11899573800000063
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56427,
-    "arm":"filtered",
-    "wall_seconds":0.2248934999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56427,
+    "arm": "filtered",
+    "wall_seconds": 0.10401702800027124,
+    "cpu_seconds": 0.10401552400000025
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56427,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2422873001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56427,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.10697481900024286,
+    "cpu_seconds": 0.10696263799999972
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56427,
-    "arm":"memory_random",
-    "wall_seconds":0.2242193001,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56427,
+    "arm": "memory_random",
+    "wall_seconds": 0.11114021499997762,
+    "cpu_seconds": 0.11113754199999981
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56428,
-    "arm":"direct",
-    "wall_seconds":0.2238138001,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56428,
+    "arm": "direct",
+    "wall_seconds": 0.11683478199984165,
+    "cpu_seconds": 0.11683115299999969
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56428,
-    "arm":"filtered",
-    "wall_seconds":0.2207924002,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56428,
+    "arm": "filtered",
+    "wall_seconds": 0.11928116599983696,
+    "cpu_seconds": 0.11927892900000003
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56428,
-    "arm":"local_rank_control",
-    "wall_seconds":0.236212,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56428,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.08789478299968323,
+    "cpu_seconds": 0.08789235500000014
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56428,
-    "arm":"memory_random",
-    "wall_seconds":0.2295553,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56428,
+    "arm": "memory_random",
+    "wall_seconds": 0.10606533600002876,
+    "cpu_seconds": 0.10606256799999958
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56429,
-    "arm":"direct",
-    "wall_seconds":0.222821,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56429,
+    "arm": "direct",
+    "wall_seconds": 0.1074510729999929,
+    "cpu_seconds": 0.10745004899999966
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56429,
-    "arm":"filtered",
-    "wall_seconds":0.2285217999,
-    "cpu_seconds":0.21875
+    "scenario": "APP-SCHEDULING",
+    "seed": 56429,
+    "arm": "filtered",
+    "wall_seconds": 0.10983050599998023,
+    "cpu_seconds": 0.10911185500000009
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56429,
-    "arm":"local_rank_control",
-    "wall_seconds":0.2416220999,
-    "cpu_seconds":0.234375
+    "scenario": "APP-SCHEDULING",
+    "seed": 56429,
+    "arm": "local_rank_control",
+    "wall_seconds": 0.09337059199970099,
+    "cpu_seconds": 0.09334206399999978
   },
   {
-    "scenario":"APP-SCHEDULING",
-    "seed":56429,
-    "arm":"memory_random",
-    "wall_seconds":0.229234,
-    "cpu_seconds":0.203125
+    "scenario": "APP-SCHEDULING",
+    "seed": 56429,
+    "arm": "memory_random",
+    "wall_seconds": 0.11451222000005146,
+    "cpu_seconds": 0.11451079099999983
   }
 ]

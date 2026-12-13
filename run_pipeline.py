@@ -38,7 +38,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
 
     if args.stage in {"validate", "all"}:
-        run_cmd([sys.executable, "-m", "pytest", "-v", str(ROOT / "tests/test_core.py")])
+        run_cmd([sys.executable, "-m", "pytest", "-v", str(ROOT / "tests")])
         run_cmd([sys.executable, str(SRC / "validate_benchmarks.py"), str(args.out)])
     if args.stage in {"smoke", "all"}:
         run_cmd([sys.executable, str(SRC / "smoke_baselines.py"), str(args.out)])

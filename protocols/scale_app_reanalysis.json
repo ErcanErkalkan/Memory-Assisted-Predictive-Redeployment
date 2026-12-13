@@ -1,0 +1,45 @@
+{
+  "id": "JMSM1989464-SCALE-APP-02",
+  "scope": "Retrospective D30 rerun with strict Pareto ranks. All 240 runs are new. No historical execution binding is assumed.",
+  "scenarios": [
+    "APP-RESOURCE",
+    "APP-SCHEDULING"
+  ],
+  "arms": [
+    "filtered",
+    "direct",
+    "memory_random",
+    "local_rank_control"
+  ],
+  "seed_start": 56400,
+  "seeds_per_case": 30,
+  "states": 10,
+  "N": 100,
+  "d": 30,
+  "FE_per_state": 700,
+  "K": 100,
+  "H": 4,
+  "quotas": [
+    70,
+    35,
+    25,
+    50,
+    20
+  ],
+  "direct_reserved_q": 25,
+  "reference": "1001 distinct images per state, including both endpoints, uniformly spaced in f1 minus f2. RESOURCE uses the KKT fixed point. SCHEDULING uses the two analytical branches. HV retains the D10 boxes. References are offline only.",
+  "inference": "Paired two-sided Wilcoxon signed-rank tests on 30 seed means per scenario/comparator/metric (2 scenarios x 3 comparators x 2 metrics = 12 tests), jointly Holm adjusted.",
+  "parent_protocol": "JMSM1989464-FINAL-SCALE-APP-01",
+  "box": {
+    "APP-RESOURCE": [
+      1.2,
+      2.010281281209122
+    ],
+    "APP-SCHEDULING": [
+      1.2,
+      2.116034191748336
+    ]
+  },
+  "dominance": "Componentwise weak improvement with at least one strict improvement. Identical objective pairs share a rank. No epsilon.",
+  "rng": "UTF-8 pipe-separated scenario, seed, state, role. First eight bytes of SHA256, unsigned little-endian, passed to numpy.random.default_rng."
+}

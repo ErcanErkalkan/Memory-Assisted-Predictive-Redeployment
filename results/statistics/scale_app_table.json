@@ -1,0 +1,66 @@
+[
+  {
+    "scenario": "APP-RESOURCE",
+    "arm": "direct",
+    "HV_mean": 0.7781296047463439,
+    "HV_std": 0.007481969449641758,
+    "IGD_mean": 0.09721855703086914,
+    "IGD_std": 0.007299552976547009
+  },
+  {
+    "scenario": "APP-RESOURCE",
+    "arm": "filtered",
+    "HV_mean": 0.7797837829336938,
+    "HV_std": 0.007250215089838519,
+    "IGD_mean": 0.09675735391503132,
+    "IGD_std": 0.007488045474824769
+  },
+  {
+    "scenario": "APP-RESOURCE",
+    "arm": "local_rank_control",
+    "HV_mean": 0.7622692910517098,
+    "HV_std": 0.007759101208272002,
+    "IGD_mean": 0.11351899746891911,
+    "IGD_std": 0.008282826183363933
+  },
+  {
+    "scenario": "APP-RESOURCE",
+    "arm": "memory_random",
+    "HV_mean": 0.7788907455568873,
+    "HV_std": 0.007529290180576288,
+    "IGD_mean": 0.09597156793047548,
+    "IGD_std": 0.007239953820489234
+  },
+  {
+    "scenario": "APP-SCHEDULING",
+    "arm": "direct",
+    "HV_mean": 0.7709067023921329,
+    "HV_std": 0.006627950185339972,
+    "IGD_mean": 0.11924070396337579,
+    "IGD_std": 0.0058716694474882656
+  },
+  {
+    "scenario": "APP-SCHEDULING",
+    "arm": "filtered",
+    "HV_mean": 0.770952811909569,
+    "HV_std": 0.006710538567668029,
+    "IGD_mean": 0.11869335207190537,
+    "IGD_std": 0.005125922359409498
+  },
+  {
+    "scenario": "APP-SCHEDULING",
+    "arm": "local_rank_control",
+    "HV_mean": 0.760745659509807,
+    "HV_std": 0.01044840304004181,
+    "IGD_mean": 0.13495613529890868,
+    "IGD_std": 0.00824409274958643
+  },
+  {
+    "scenario": "APP-SCHEDULING",
+    "arm": "memory_random",
+    "HV_mean": 0.7722056597378781,
+    "HV_std": 0.006122958955088658,
+    "IGD_mean": 0.11473021338512303,
+    "IGD_std": 0.00532348452283673
+  }
+]

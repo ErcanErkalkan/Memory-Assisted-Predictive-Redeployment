@@ -1,7 +1,10 @@
 {
+  "protocol": "JMSM1989464-SCALE-APP-02",
+  "protocol_sha256": "4892a807297ee3168673f8427361422ea65a764a47872a10e3a64f6a6395430a",
+  "reference_points_per_state": 1001,
   "trajectories": 240,
   "optimizer_FE": 1680000,
-  "adjusted_significant": 5,
+  "adjusted_significant": 6,
   "filtered_favorable": 5,
-  "comparator_favorable": 0
+  "comparator_favorable": 1
 }
